@@ -3,18 +3,12 @@
 A simple weather application that allows users to check the current weather conditions for a specific location.
 
 ## Table of Contents
-
-- [Demo](#demo)
 - [Features](#features)
 - [Technologies Used](#technologies-used)
 - [Getting Started](#getting-started)
 - [How to Use](#how-to-use)
 - [API Key](#api-key)
 - [License](#license)
-
-## Demo
-
-![Weather App Screenshot](img/screenshot.png)
 
 ## Features
 
